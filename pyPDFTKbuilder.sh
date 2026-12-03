@@ -1,4 +1,5 @@
 #!/bin/sh
-. /opt/venv/bin/activate
-cd /opt/pyPDFTKbuilder
+DIR=/usr/local/libexec
+. /${DIR}/pyenv/bin/activate
+cd /${DIR}/pyPDFTKbuilder
 exec python pyPDFTKbuilder.py

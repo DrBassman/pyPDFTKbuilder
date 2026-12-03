@@ -17,7 +17,7 @@ from PyPDF4 import PdfFileReader
 if os.name == "nt":
     PDFTK_PATH =  os.path.abspath(os.path.join(os.path.dirname(__file__), 'PDFtk Server', 'pdftk.exe'))
 elif os.name == "posix":
-    PDFTK_PATH = "/usr/local/bin/pdftk"
+    PDFTK_PATH = "pdftl"
 else:
     PDFTK_PATH = ""
 
