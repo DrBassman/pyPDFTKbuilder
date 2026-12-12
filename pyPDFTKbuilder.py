@@ -62,8 +62,11 @@ class pyPDFTKbuilder(QMainWindow):
         # Keep track of working directory...
         if self.settings.contains("workingDir"):
             self.workingDir = self.settings.value("workingDir")
+            if not os.path.isdir(self.workingDir):
+                self.workingDir = getDocumentsPath()
         else:
             self.settings.setValue("workingDir", getDocumentsPath())    
+            self.workingDir = self.settings.value("workingDir")
 
         # Add code to the QPushButtons...
         self.ui.add_pushButton.clicked.connect(self.joinFilesAdd)
